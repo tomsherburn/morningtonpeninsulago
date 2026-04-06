@@ -1,0 +1,28 @@
+{
+  "name": "TripPlan",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Trip plan name"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Trip date"
+    },
+    "activity_ids": {
+      "type": "array",
+      "description": "Ordered list of activity IDs",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

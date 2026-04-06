@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-inter: 'Inter', sans-serif;
+    --font-display: 'Playfair Display', serif;
+
+    --background: 200 20% 98%;
+    --foreground: 210 40% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 11%;
+    --primary: 192 70% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 35 60% 92%;
+    --secondary-foreground: 35 50% 25%;
+    --muted: 200 15% 94%;
+    --muted-foreground: 210 10% 45%;
+    --accent: 170 50% 90%;
+    --accent-foreground: 170 50% 20%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 200 15% 88%;
+    --input: 200 15% 88%;
+    --ring: 192 70% 38%;
+    --chart-1: 192 70% 38%;
+    --chart-2: 170 50% 45%;
+    --chart-3: 35 60% 55%;
+    --chart-4: 280 45% 55%;
+    --chart-5: 350 60% 55%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 210 40% 11%;
+    --sidebar-primary: 192 70% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 170 50% 90%;
+    --sidebar-accent-foreground: 170 50% 20%;
+    --sidebar-border: 200 15% 88%;
+    --sidebar-ring: 192 70% 38%;
+  }
+
+  .dark {
+    --background: 210 30% 8%;
+    --foreground: 200 15% 95%;
+    --card: 210 25% 12%;
+    --card-foreground: 200 15% 95%;
+    --popover: 210 25% 12%;
+    --popover-foreground: 200 15% 95%;
+    --primary: 192 70% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 35 30% 18%;
+    --secondary-foreground: 35 40% 85%;
+    --muted: 210 20% 15%;
+    --muted-foreground: 200 10% 55%;
+    --accent: 170 30% 18%;
+    --accent-foreground: 170 40% 80%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 20% 18%;
+    --input: 210 20% 18%;
+    --ring: 192 70% 45%;
+    --chart-1: 192 70% 50%;
+    --chart-2: 170 50% 50%;
+    --chart-3: 35 60% 60%;
+    --chart-4: 280 45% 60%;
+    --chart-5: 350 60% 60%;
+    --sidebar-background: 210 25% 10%;
+    --sidebar-foreground: 200 15% 95%;
+    --sidebar-primary: 192 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 170 30% 18%;
+    --sidebar-accent-foreground: 170 40% 80%;
+    --sidebar-border: 210 20% 18%;
+    --sidebar-ring: 192 70% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+    overscroll-behavior: none;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Safe area inset helper */
+.safe-area-inset {
+  padding-top: env(safe-area-inset-top);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+}
+
+.safe-area-inset-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.safe-area-inset-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Prevent text selection on interactive elements */
+button, [role="button"], .card-interactive {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Pull-to-refresh indicator */
+.ptr-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: height 0.2s ease;
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Activity",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "adventure",
+        "nature",
+        "food_wine",
+        "beach",
+        "family",
+        "culture",
+        "wellness",
+        "market"
+      ]
+    },
+    "min_age": {
+      "type": "number"
+    },
+    "max_age": {
+      "type": "number"
+    },
+    "latitude": {
+      "type": "number"
+    },
+    "longitude": {
+      "type": "number"
+    },
+    "location_name": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "string"
+    },
+    "price_range": {
+      "type": "string",
+      "enum": [
+        "free",
+        "budget",
+        "moderate",
+        "premium"
+      ]
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Primary photo URL"
+    },
+    "photos": {
+      "type": "array",
+      "description": "Additional photo URLs",
+      "items": {
+        "type": "string"
+      }
+    },
+    "open_time": {
+      "type": "string",
+      "description": "Opening time e.g. 09:00"
+    },
+    "close_time": {
+      "type": "string",
+      "description": "Closing time e.g. 17:00"
+    },
+    "open_days": {
+      "type": "array",
+      "description": "Days open: mon tue wed thu fri sat sun",
+      "items": {
+        "type": "string"
+      }
+    },
+    "seasons": {
+      "type": "array",
+      "description": "Best seasons: summer autumn winter spring. Leave empty for year-round.",
+      "items": {
+        "type": "string",
+        "enum": [
+          "summer",
+          "autumn",
+          "winter",
+          "spring"
+        ]
+      }
+    },
+    "is_today_special": {
+      "type": "boolean",
+      "description": "If true, this event only appears on its open_days (e.g. weekly markets)"
+    },
+    "website": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "description",
+    "category",
+    "latitude",
+    "longitude"
+  ]
+}

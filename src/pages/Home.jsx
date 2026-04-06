@@ -109,7 +109,7 @@ export default function Home() {
   }
 
   return (
-    <div className="h-[calc(100vh-56px)] lg:h-screen flex flex-col overflow-hidden bg-background">
+    <div className="h-[calc(100vh-56px)] lg:h-screen flex flex-col bg-background pb-24 lg:pb-0">
       <WeatherBanner />
       <div className="flex flex-1 overflow-hidden">
         {/* Sidebar  desktop only */}

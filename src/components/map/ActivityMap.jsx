@@ -86,7 +86,7 @@ export default function ActivityMap({ activities, selectedActivity }) {
   const containerRef = useRef(null);
 
   return (
-    <div ref={containerRef} className="w-full h-full rounded-xl overflow-hidden shadow-lg border border-border">
+    <div ref={containerRef} className="relative isolate w-full h-full rounded-xl overflow-hidden shadow-lg border border-border">
       <MapContainer
         center={center}
         zoom={11}

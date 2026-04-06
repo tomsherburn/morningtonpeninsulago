@@ -26,7 +26,7 @@ export default function TabRoutes() {
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
         transition={{ duration: 0.15, ease: 'easeInOut' }}
-        className="absolute inset-0 flex flex-col"
+        className="absolute inset-0 flex flex-col z-0"
       >
         <Routes>
           <Route path="/Home" element={<Home />} />
